@@ -1,0 +1,541 @@
+{
+  "split": "test",
+  "model": "ViT-L-14-quickgelu/dfn2b",
+  "single_view": {
+    "images": 1704,
+    "top1": 0.9542,
+    "top3": 1.0,
+    "type_top1": 0.9777
+  },
+  "multi_view": {
+    "mean": {
+      "images": 1704,
+      "top1": 0.9689,
+      "top3": 0.9988,
+      "type_top1": 0.9847
+    },
+    "produce_weighted_mean": {
+      "images": 1704,
+      "top1": 0.9701,
+      "top3": 1.0,
+      "type_top1": 0.9853
+    },
+    "conf_power_1": {
+      "images": 1704,
+      "top1": 0.9689,
+      "top3": 1.0,
+      "type_top1": 0.9847
+    },
+    "conf_power_4": {
+      "images": 1704,
+      "top1": 0.9695,
+      "top3": 0.9994,
+      "type_top1": 0.9847
+    },
+    "conf_power_8": {
+      "images": 1704,
+      "top1": 0.966,
+      "top3": 0.9994,
+      "type_top1": 0.9818
+    },
+    "most_confident_view": {
+      "images": 1704,
+      "top1": 0.9542,
+      "top3": 0.9941,
+      "type_top1": 0.9736
+    }
+  },
+  "app_default": {
+    "images": 1704,
+    "top1": 0.9689,
+    "top3": 1.0,
+    "type_top1": 0.9847
+  },
+  "per_class_top1": {
+    "apple_gala": 0.859,
+    "apple_golden_delicious": 0.844,
+    "apple_granny_smith": 1.0,
+    "apple_pink_lady": 0.966,
+    "apple_red_delicious": 1.0,
+    "asparagus": 1.0,
+    "avocado": 1.0,
+    "banana": 1.0,
+    "beet_red": 1.0,
+    "cabbage": 1.0,
+    "cantaloupe": 1.0,
+    "carrot": 1.0,
+    "cucumber": 1.0,
+    "eggplant": 1.0,
+    "garlic": 1.0,
+    "ginger_root": 1.0,
+    "grapefruit_red": 0.529,
+    "kiwi": 1.0,
+    "leek": 1.0,
+    "lemon": 1.0,
+    "lime": 1.0,
+    "mandarin": 0.941,
+    "mango": 1.0,
+    "melon_galia": 0.812,
+    "melon_honeydew": 1.0,
+    "mushroom_brown": 1.0,
+    "nectarine": 1.0,
+    "onion_yellow": 1.0,
+    "orange": 1.0,
+    "papaya": 1.0,
+    "passion_fruit": 1.0,
+    "peach": 1.0,
+    "pear_anjou": 1.0,
+    "pear_bosc": 1.0,
+    "pear_conference": 0.955,
+    "pepper_green": 1.0,
+    "pepper_orange": 1.0,
+    "pepper_red": 1.0,
+    "pepper_yellow": 1.0,
+    "pineapple": 1.0,
+    "plum": 1.0,
+    "pomegranate": 1.0,
+    "potato_floury": 0.75,
+    "potato_yellow": 1.0,
+    "sweet_potato": 1.0,
+    "tomato_beefsteak": 1.0,
+    "tomato_on_vine": 0.93,
+    "tomato_regular": 1.0,
+    "watermelon": 1.0,
+    "zucchini": 1.0
+  },
+  "top_confusions": [
+    {
+      "true": "grapefruit_red",
+      "predicted": "orange",
+      "count": 16
+    },
+    {
+      "true": "apple_golden_delicious",
+      "predicted": "apple_granny_smith",
+      "count": 7
+    },
+    {
+      "true": "apple_gala",
+      "predicted": "apple_pink_lady",
+      "count": 7
+    },
+    {
+      "true": "melon_galia",
+      "predicted": "cantaloupe",
+      "count": 5
+    },
+    {
+      "true": "potato_floury",
+      "predicted": "potato_yellow",
+      "count": 4
+    },
+    {
+      "true": "mandarin",
+      "predicted": "orange",
+      "count": 3
+    },
+    {
+      "true": "tomato_on_vine",
+      "predicted": "tomato_regular",
+      "count": 3
+    },
+    {
+      "true": "apple_pink_lady",
+      "predicted": "apple_gala",
+      "count": 2
+    },
+    {
+      "true": "apple_gala",
+      "predicted": "apple_red_delicious",
+      "count": 2
+    },
+    {
+      "true": "pear_conference",
+      "predicted": "pear_anjou",
+      "count": 2
+    },
+    {
+      "true": "melon_galia",
+      "predicted": "grapefruit_red",
+      "count": 1
+    },
+    {
+      "true": "mandarin",
+      "predicted": "lemon",
+      "count": 1
+    }
+  ],
+  "stress": {
+    "rotated_90": {
+      "single_view": {
+        "images": 568,
+        "top1": 0.9595,
+        "top3": 1.0,
+        "type_top1": 0.9789
+      },
+      "multi_view": {
+        "images": 568,
+        "top1": 0.9683,
+        "top3": 1.0,
+        "type_top1": 0.9824
+      },
+      "all_aggregators": {
+        "mean": {
+          "images": 568,
+          "top1": 0.9736,
+          "top3": 0.9965,
+          "type_top1": 0.9859
+        },
+        "produce_weighted_mean": {
+          "images": 568,
+          "top1": 0.9718,
+          "top3": 1.0,
+          "type_top1": 0.9842
+        },
+        "conf_power_1": {
+          "images": 568,
+          "top1": 0.9683,
+          "top3": 1.0,
+          "type_top1": 0.9824
+        },
+        "conf_power_4": {
+          "images": 568,
+          "top1": 0.9683,
+          "top3": 1.0,
+          "type_top1": 0.9824
+        },
+        "conf_power_8": {
+          "images": 568,
+          "top1": 0.9665,
+          "top3": 1.0,
+          "type_top1": 0.9824
+        },
+        "most_confident_view": {
+          "images": 568,
+          "top1": 0.963,
+          "top3": 0.9982,
+          "type_top1": 0.9806
+        }
+      }
+    },
+    "upside_down": {
+      "single_view": {
+        "images": 568,
+        "top1": 0.9437,
+        "top3": 1.0,
+        "type_top1": 0.9736
+      },
+      "multi_view": {
+        "images": 568,
+        "top1": 0.9648,
+        "top3": 0.9982,
+        "type_top1": 0.9789
+      },
+      "all_aggregators": {
+        "mean": {
+          "images": 568,
+          "top1": 0.9665,
+          "top3": 0.9965,
+          "type_top1": 0.9789
+        },
+        "produce_weighted_mean": {
+          "images": 568,
+          "top1": 0.9648,
+          "top3": 0.9982,
+          "type_top1": 0.9789
+        },
+        "conf_power_1": {
+          "images": 568,
+          "top1": 0.9648,
+          "top3": 0.9982,
+          "type_top1": 0.9789
+        },
+        "conf_power_4": {
+          "images": 568,
+          "top1": 0.9665,
+          "top3": 0.9982,
+          "type_top1": 0.9771
+        },
+        "conf_power_8": {
+          "images": 568,
+          "top1": 0.9683,
+          "top3": 1.0,
+          "type_top1": 0.9789
+        },
+        "most_confident_view": {
+          "images": 568,
+          "top1": 0.963,
+          "top3": 0.9947,
+          "type_top1": 0.9771
+        }
+      }
+    },
+    "zoomed_out_off_centre": {
+      "single_view": {
+        "images": 568,
+        "top1": 0.6391,
+        "top3": 0.8574,
+        "type_top1": 0.7095
+      },
+      "multi_view": {
+        "images": 568,
+        "top1": 0.882,
+        "top3": 0.9859,
+        "type_top1": 0.9261
+      },
+      "all_aggregators": {
+        "mean": {
+          "images": 568,
+          "top1": 0.8134,
+          "top3": 0.9718,
+          "type_top1": 0.8697
+        },
+        "produce_weighted_mean": {
+          "images": 568,
+          "top1": 0.882,
+          "top3": 0.9859,
+          "type_top1": 0.9243
+        },
+        "conf_power_1": {
+          "images": 568,
+          "top1": 0.882,
+          "top3": 0.9859,
+          "type_top1": 0.9261
+        },
+        "conf_power_4": {
+          "images": 568,
+          "top1": 0.8838,
+          "top3": 0.9894,
+          "type_top1": 0.9296
+        },
+        "conf_power_8": {
+          "images": 568,
+          "top1": 0.8838,
+          "top3": 0.9894,
+          "type_top1": 0.9313
+        },
+        "most_confident_view": {
+          "images": 568,
+          "top1": 0.8222,
+          "top3": 0.9173,
+          "type_top1": 0.8785
+        }
+      }
+    },
+    "tilted_perspective": {
+      "single_view": {
+        "images": 568,
+        "top1": 0.963,
+        "top3": 0.9982,
+        "type_top1": 0.9824
+      },
+      "multi_view": {
+        "images": 568,
+        "top1": 0.9648,
+        "top3": 0.9965,
+        "type_top1": 0.9789
+      },
+      "all_aggregators": {
+        "mean": {
+          "images": 568,
+          "top1": 0.9648,
+          "top3": 0.9982,
+          "type_top1": 0.9789
+        },
+        "produce_weighted_mean": {
+          "images": 568,
+          "top1": 0.9648,
+          "top3": 0.9965,
+          "type_top1": 0.9789
+        },
+        "conf_power_1": {
+          "images": 568,
+          "top1": 0.9648,
+          "top3": 0.9965,
+          "type_top1": 0.9789
+        },
+        "conf_power_4": {
+          "images": 568,
+          "top1": 0.963,
+          "top3": 0.9965,
+          "type_top1": 0.9789
+        },
+        "conf_power_8": {
+          "images": 568,
+          "top1": 0.9577,
+          "top3": 0.9982,
+          "type_top1": 0.9771
+        },
+        "most_confident_view": {
+          "images": 568,
+          "top1": 0.9525,
+          "top3": 0.993,
+          "type_top1": 0.9718
+        }
+      }
+    },
+    "dim_light": {
+      "single_view": {
+        "images": 568,
+        "top1": 0.9542,
+        "top3": 0.9982,
+        "type_top1": 0.9771
+      },
+      "multi_view": {
+        "images": 568,
+        "top1": 0.9595,
+        "top3": 0.9982,
+        "type_top1": 0.9754
+      },
+      "all_aggregators": {
+        "mean": {
+          "images": 568,
+          "top1": 0.9595,
+          "top3": 0.9982,
+          "type_top1": 0.9754
+        },
+        "produce_weighted_mean": {
+          "images": 568,
+          "top1": 0.9595,
+          "top3": 0.9982,
+          "type_top1": 0.9754
+        },
+        "conf_power_1": {
+          "images": 568,
+          "top1": 0.9595,
+          "top3": 0.9982,
+          "type_top1": 0.9754
+        },
+        "conf_power_4": {
+          "images": 568,
+          "top1": 0.9683,
+          "top3": 0.9965,
+          "type_top1": 0.9824
+        },
+        "conf_power_8": {
+          "images": 568,
+          "top1": 0.9665,
+          "top3": 0.9965,
+          "type_top1": 0.9824
+        },
+        "most_confident_view": {
+          "images": 568,
+          "top1": 0.9613,
+          "top3": 0.9947,
+          "type_top1": 0.9806
+        }
+      }
+    },
+    "motion_blur": {
+      "single_view": {
+        "images": 568,
+        "top1": 0.9032,
+        "top3": 1.0,
+        "type_top1": 0.9401
+      },
+      "multi_view": {
+        "images": 568,
+        "top1": 0.9067,
+        "top3": 0.9965,
+        "type_top1": 0.9489
+      },
+      "all_aggregators": {
+        "mean": {
+          "images": 568,
+          "top1": 0.9102,
+          "top3": 0.9982,
+          "type_top1": 0.9507
+        },
+        "produce_weighted_mean": {
+          "images": 568,
+          "top1": 0.9085,
+          "top3": 0.9965,
+          "type_top1": 0.9507
+        },
+        "conf_power_1": {
+          "images": 568,
+          "top1": 0.9067,
+          "top3": 0.9965,
+          "type_top1": 0.9489
+        },
+        "conf_power_4": {
+          "images": 568,
+          "top1": 0.9067,
+          "top3": 0.9965,
+          "type_top1": 0.9454
+        },
+        "conf_power_8": {
+          "images": 568,
+          "top1": 0.9085,
+          "top3": 0.9965,
+          "type_top1": 0.9454
+        },
+        "most_confident_view": {
+          "images": 568,
+          "top1": 0.882,
+          "top3": 0.9771,
+          "type_top1": 0.919
+        }
+      }
+    }
+  },
+  "phone_photos": [
+    {
+      "file": "IMG_8152.jpg",
+      "top": [
+        [
+          "mandarin",
+          1.0
+        ],
+        [
+          "orange",
+          0.0
+        ],
+        [
+          "grapefruit_red",
+          0.0
+        ]
+      ]
+    },
+    {
+      "file": "IMG_8153.jpg",
+      "top": [
+        [
+          "mandarin",
+          0.997
+        ],
+        [
+          "orange",
+          0.002
+        ],
+        [
+          "pepper_orange",
+          0.0
+        ]
+      ]
+    },
+    {
+      "file": "IMG_8154.jpg",
+      "top": [
+        [
+          "mandarin",
+          1.0
+        ],
+        [
+          "orange",
+          0.0
+        ],
+        [
+          "grapefruit_red",
+          0.0
+        ]
+      ]
+    }
+  ],
+  "produce_check": {
+    "packaged_goods_flagged": 0.985,
+    "packaged_images": 196,
+    "real_produce_wrongly_flagged": 0.0012
+  },
+  "seconds": 1899
+}

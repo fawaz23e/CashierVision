@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CashierVision</title>
+  <meta name="description" content="Point a camera at produce and get the likely item and PLU code.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2310b981'/%3E%3Cpath d='M9 18c0-5 4-9 9-9h5v5c0 5-4 9-9 9H9z' fill='%23052e22'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 6-14 14-14v3c0 6-5 11-11 11H5z" fill="currentColor"/><path d="M5 19l8-8" stroke="#052e22" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m0 0l-5 5m5-5l5 5M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8a2 2 0 012-2h2l1.5-2h5L16 6h2a2 2 0 012 2v9a2 2 0 01-2 2H6a2 2 0 01-2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-focus" viewBox="0 0 24 24"><path d="M4 9V5a1 1 0 011-1h4M15 4h4a1 1 0 011 1v4M20 15v4a1 1 0 01-1 1h-4M9 20H5a1 1 0 01-1-1v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="2" fill="currentColor"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8h6M9 12h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-shutter" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="6" fill="currentColor"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4M12 17v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M8 14h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark"><svg><use href="#i-leaf"/></svg></span>
+      <div>
+        <h1>CashierVision</h1>
+        <p>Produce recognition &amp; PLU assist</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span id="status" class="status-pill" data-state="loading"><span class="dot"></span><span id="status-text">Connecting…</span></span>
+      <button class="ghost-btn" id="open-samples" type="button"><svg><use href="#i-grid"/></svg><span>Try real store photos</span></button>
+      <button class="ghost-btn icon-only" id="open-help" type="button" aria-label="Keyboard shortcuts"><svg><use href="#i-keyboard"/></svg></button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Capture -->
+    <section class="panel stage-panel" aria-label="Photo">
+      <div id="stage" class="stage" data-mode="empty">
+        <div class="dropzone" id="dropzone">
+          <div class="drop-art" aria-hidden="true">
+            <span class="fruit f1"></span><span class="fruit f2"></span><span class="fruit f3"></span>
+          </div>
+          <h2>Show me the produce</h2>
+          <p>Drop a photo, paste one, or use the camera. Any angle and any background, hands and bags included.</p>
+          <div class="drop-actions">
+            <button class="primary-btn" id="pick-file" type="button"><svg><use href="#i-upload"/></svg>Upload photo</button>
+            <button class="secondary-btn" id="start-camera" type="button"><svg><use href="#i-camera"/></svg>Use camera</button>
+          </div>
+          <p class="hint">JPEG, PNG, WebP or iPhone HEIC · <kbd>⌘</kbd><kbd>V</kbd> to paste</p>
+        </div>
+
+        <div class="viewer" id="viewer" hidden>
+          <div class="img-wrap" id="img-wrap">
+            <img id="photo" alt="Photo being analysed">
+            <div class="focus-box" id="focus-box" hidden></div>
+            <div class="scan" id="scan" hidden><span></span></div>
+          </div>
+        </div>
+
+        <div class="camera" id="camera" hidden>
+          <video id="video" playsinline muted></video>
+          <div class="camera-frame" aria-hidden="true"></div>
+          <div class="camera-bar">
+            <button class="round-btn" id="stop-camera" type="button" aria-label="Close camera"><svg><use href="#i-x"/></svg></button>
+            <button class="shutter" id="shutter" type="button" aria-label="Take photo"><svg><use href="#i-shutter"/></svg></button>
+            <span class="round-spacer"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <button class="tool-btn" id="tb-upload" type="button"><svg><use href="#i-upload"/></svg><span>Upload</span></button>
+        <button class="tool-btn" id="tb-camera" type="button"><svg><use href="#i-camera"/></svg><span>Camera</span></button>
+        <button class="tool-btn" id="tb-focus" type="button" disabled aria-pressed="false" title="Drag a box around the item to analyse just that area"><svg><use href="#i-focus"/></svg><span>Focus on item</span></button>
+        <span class="toolbar-spacer"></span>
+        <span class="meta" id="meta"></span>
+        <button class="tool-btn" id="tb-clear" type="button" disabled><svg><use href="#i-x"/></svg><span>Clear</span></button>
+      </div>
+      <input type="file" id="file-input" accept="image/*,.heic,.heif" hidden>
+    </section>
+
+    <!-- Results -->
+    <section class="panel result-panel" aria-label="Suggestions" aria-live="polite">
+      <div id="result-empty" class="result-empty">
+        <div class="pulse-ring" aria-hidden="true"><svg><use href="#i-leaf"/></svg></div>
+        <h3>Waiting for a photo</h3>
+        <p>Suggestions and PLU codes show up here. Tap a code to add it to the ticket.</p>
+        <ul class="tips">
+          <li>Fill the frame with the item if you can</li>
+          <li>If there's clutter, use <b>Focus on item</b> and drag a box around it</li>
+          <li>Size, variety and organic status can change the PLU, so check the sticker</li>
+        </ul>
+      </div>
+
+      <div id="result" hidden>
+        <div class="banner" id="banner"><svg class="banner-icon"><use href="#i-check"/></svg><span id="banner-text"></span></div>
+
+        <article class="top-card" id="top-card">
+          <div class="top-head">
+            <div>
+              <span class="chip" id="top-category"></span>
+              <h2 id="top-name"></h2>
+            </div>
+            <div class="ring" id="top-ring" style="--p:0">
+              <svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="17"/><circle class="ring-fg" cx="21" cy="21" r="17"/></svg>
+              <span id="top-pct">0%</span>
+            </div>
+          </div>
+          <div class="plu-row" id="top-plus"></div>
+        </article>
+
+        <h4 class="section-label">Other possibilities</h4>
+        <ol class="alts" id="alts"></ol>
+
+        <div class="manual">
+          <label class="search">
+            <svg><use href="#i-search"/></svg>
+            <input id="search" type="search" placeholder="Not right? Search 54 items or type a PLU…" autocomplete="off">
+          </label>
+          <ul class="search-results" id="search-results" hidden></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ticket -->
+    <aside class="panel ticket-panel" aria-label="Ticket">
+      <div class="ticket-head">
+        <h3><svg><use href="#i-receipt"/></svg>Ticket</h3>
+        <button class="link-btn" id="clear-ticket" type="button">Clear</button>
+      </div>
+      <ul class="ticket" id="ticket"></ul>
+      <div class="ticket-empty" id="ticket-empty">No items yet. Tap a PLU code to add it.</div>
+      <div class="ticket-foot">
+        <span><b id="ticket-count">0</b> items</span>
+        <span class="muted" id="ticket-lines">0 lines</span>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="foot">
+    PLU codes are common IFPS examples, not a guarantee. Retailer rules, size, variety and organic status (leading 9) can change the code. Always confirm before ringing up.
+  </footer>
+
+  <!-- Samples drawer -->
+  <div class="drawer-backdrop" id="samples-backdrop" hidden></div>
+  <aside class="drawer" id="samples" aria-label="Sample photos" hidden>
+    <div class="drawer-head">
+      <div>
+        <h3>Real store photos</h3>
+        <p>Held-out test photos from the Grocery Store Dataset. The model never trained on these.</p>
+      </div>
+      <button class="round-btn" id="close-samples" type="button" aria-label="Close"><svg><use href="#i-x"/></svg></button>
+    </div>
+    <div class="sample-grid" id="sample-grid"></div>
+    <button class="secondary-btn wide" id="more-samples" type="button">Shuffle</button>
+  </aside>
+
+  <!-- Shortcuts -->
+  <dialog id="help" class="help">
+    <h3>Keyboard shortcuts</h3>
+    <dl>
+      <dt><kbd>U</kbd></dt><dd>Upload a photo</dd>
+      <dt><kbd>C</kbd></dt><dd>Open camera / take photo</dd>
+      <dt><kbd>F</kbd></dt><dd>Focus on item (draw a box)</dd>
+      <dt><kbd>1</kbd>–<kbd>5</kbd></dt><dd>Add that suggestion's first PLU to the ticket</dd>
+      <dt><kbd>/</kbd></dt><dd>Search the catalog</dd>
+      <dt><kbd>S</kbd></dt><dd>Sample photos</dd>
+      <dt><kbd>Esc</kbd></dt><dd>Clear / close</dd>
+    </dl>
+    <form method="dialog"><button class="primary-btn wide">Got it</button></form>
+  </dialog>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="/static/app.js" type="module"></script>
+</body>
+</html>

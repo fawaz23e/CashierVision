@@ -1,3 +1,12 @@
 """CashierVision reusable project code."""
 
-__all__ = ["dataset", "inference", "plu"]
+__all__ = [
+    "augment",
+    "catalog",
+    "clip_model",
+    "dataset",
+    "features",
+    "inference",
+    "plu",
+    "predictor",
+]

@@ -1,0 +1,55 @@
+label,display_name,category,grocery_classes,fruits360_dir,prompt_names
+apple_golden_delicious,Golden Delicious Apple,fruit,Golden-Delicious,,golden delicious apple;yellow apple
+apple_granny_smith,Granny Smith Apple,fruit,Granny-Smith,,granny smith apple;green apple
+apple_pink_lady,Pink Lady Apple,fruit,Pink-Lady,,pink lady apple;cripps pink apple
+apple_red_delicious,Red Delicious Apple,fruit,Red-Delicious,,red delicious apple;dark red apple
+apple_gala,Gala Apple,fruit,Royal-Gala,,gala apple;royal gala apple
+asparagus,Asparagus,vegetable,Asparagus,,asparagus;bunch of green asparagus
+avocado,Avocado,fruit,Avocado,,avocado;hass avocado
+banana,Banana,fruit,Banana,banana,banana;bunch of bananas
+beet_red,Red Beet,vegetable,Red-Beet,,red beet;beetroot
+cabbage,Cabbage,vegetable,Cabbage,,green cabbage;cabbage head
+cantaloupe,Cantaloupe,fruit,Cantaloupe,cantaloupe,cantaloupe;cantaloupe melon
+carrot,Carrot,vegetable,Carrots,,carrot;carrots
+cauliflower,Cauliflower,vegetable,,cauliflower,cauliflower;head of cauliflower
+cucumber,Cucumber,vegetable,Cucumber,,cucumber;english cucumber
+eggplant,Eggplant,vegetable,Aubergine,eggplant,eggplant;aubergine
+garlic,Garlic,vegetable,Garlic,,garlic;garlic bulb
+ginger_root,Ginger Root,vegetable,Ginger,ginger_root,ginger root;fresh ginger
+grapefruit_red,Red Grapefruit,fruit,Red-Grapefruit,,red grapefruit;ruby red grapefruit
+kiwi,Kiwi,fruit,Kiwi,,kiwi fruit;kiwifruit
+leek,Leek,vegetable,Leek,,leek;leeks
+lemon,Lemon,fruit,Lemon,lemon,lemon;yellow lemon
+lime,Lime,fruit,Lime,lime,lime;green lime
+mandarin,Mandarin / Satsuma,fruit,Satsumas,mandarin,mandarin orange;satsuma;clementine;tangerine
+mango,Mango,fruit,Mango,mango,mango;ripe mango
+melon_galia,Galia Melon,fruit,Galia-Melon,,galia melon
+melon_honeydew,Honeydew Melon,fruit,Honeydew-Melon,,honeydew melon
+mushroom_brown,Brown Mushroom,vegetable,Brown-Cap-Mushroom,,brown mushroom;cremini mushroom
+nectarine,Nectarine,fruit,Nectarine,,nectarine
+onion_red,Red Onion,vegetable,,onion_red,red onion
+onion_white,White Onion,vegetable,,onion_white,white onion
+onion_yellow,Yellow Onion,vegetable,Yellow-Onion,,yellow onion;brown onion
+orange,Orange,fruit,Orange,,orange;navel orange
+papaya,Papaya,fruit,Papaya,papaya,papaya
+passion_fruit,Passion Fruit,fruit,Passion-Fruit,passion_fruit,passion fruit
+peach,Peach,fruit,Peach,peach,peach
+pear_anjou,Anjou Pear,fruit,Anjou,,green anjou pear;anjou pear
+pear_bosc,Bosc Pear,fruit,Kaiser,,bosc pear;brown pear
+pear_conference,Conference Pear,fruit,Conference,,conference pear;long green pear
+pepper_green,Green Bell Pepper,vegetable,Green-Bell-Pepper,pepper_green,green bell pepper
+pepper_orange,Orange Bell Pepper,vegetable,Orange-Bell-Pepper,,orange bell pepper
+pepper_red,Red Bell Pepper,vegetable,Red-Bell-Pepper,pepper_red,red bell pepper
+pepper_yellow,Yellow Bell Pepper,vegetable,Yellow-Bell-Pepper,,yellow bell pepper
+pineapple,Pineapple,fruit,Pineapple,,pineapple
+plum,Plum,fruit,Plum,,plum;red plum
+pomegranate,Pomegranate,fruit,Pomegranate,,pomegranate
+potato_floury,Russet / Baking Potato,vegetable,Floury-Potato,,russet potato;baking potato
+potato_red,Red Potato,vegetable,,potato_red,red potato
+potato_yellow,Yellow Potato,vegetable,Solid-Potato,,yellow potato;waxy potato
+sweet_potato,Sweet Potato,vegetable,Sweet-Potato,,sweet potato
+tomato_beefsteak,Beefsteak Tomato,vegetable,Beef-Tomato,,beefsteak tomato;large ribbed tomato
+tomato_regular,Tomato,vegetable,Regular-Tomato,,red tomato;round tomato
+tomato_on_vine,Tomatoes on the Vine,vegetable,Vine-Tomato,,tomatoes on the vine;vine tomatoes
+watermelon,Watermelon,fruit,Watermelon,watermelon,watermelon
+zucchini,Zucchini,vegetable,Zucchini,,zucchini;courgette

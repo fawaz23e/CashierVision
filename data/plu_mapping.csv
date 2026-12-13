@@ -1,31 +1,70 @@
 produce_class,plu_code,plu_type,display_name,notes,source_status
-apple,4016,varies,Apple,"Common apple PLUs vary by variety; verify retailer mapping before use.",example_only
-apple,4017,varies,Apple,"Common apple PLUs vary by variety; verify retailer mapping before use.",example_only
-apple,4133,varies,Apple,"Common apple PLUs vary by variety; verify retailer mapping before use.",example_only
-avocado,4046,conventional,Avocado,"Often used for Hass avocado; retailer and size can vary.",example_only
-avocado,4225,conventional,Avocado,"Often used for large avocado; retailer and size can vary.",example_only
-banana,4011,conventional,Banana,"Common conventional banana code; verify retailer mapping before use.",example_only
-banana,94011,organic,Banana,"Organic codes may use a leading 9; verify retailer mapping before use.",example_only
-bell_pepper,4065,varies,Bell pepper,"Pepper PLUs can vary by color and retailer.",example_only
-broccoli,4060,conventional,Broccoli,"Common broccoli code; verify retailer mapping before use.",example_only
-cabbage,4069,varies,Cabbage,"Cabbage PLUs can vary by type and retailer.",example_only
-carrot,4562,conventional,Carrot,"Common carrot code; verify retailer mapping before use.",example_only
-cauliflower,4079,conventional,Cauliflower,"Common cauliflower code; verify retailer mapping before use.",example_only
-cucumber,4062,conventional,Cucumber,"Common cucumber code; verify retailer mapping before use.",example_only
-garlic,4608,conventional,Garlic,"Garlic PLUs can vary by packaging and retailer.",example_only
-grape,4023,varies,Grape,"Grape PLUs vary by color, seedless status, and packaging.",example_only
-kiwi,4030,conventional,Kiwi,"Common kiwi code; verify retailer mapping before use.",example_only
-lemon,4053,conventional,Lemon,"Common lemon code; verify retailer mapping before use.",example_only
-lettuce,4061,varies,Lettuce,"Lettuce PLUs vary by type and packaging.",example_only
-lime,4048,conventional,Lime,"Common lime code; verify retailer mapping before use.",example_only
-mango,4959,conventional,Mango,"Common mango code; verify retailer mapping before use.",example_only
-onion,4093,varies,Onion,"Onion PLUs vary by type, color, and size.",example_only
-orange,4012,varies,Orange,"Orange PLUs vary by type, size, and retailer.",example_only
-peach,4044,varies,Peach,"Peach PLUs vary by variety and retailer.",example_only
-pear,4024,varies,Pear,"Pear PLUs vary by variety and retailer.",example_only
-pineapple,4430,conventional,Pineapple,"Common pineapple code; verify retailer mapping before use.",example_only
-potato,4072,varies,Potato,"Potato PLUs vary by type and size.",example_only
-strawberry,4307,varies,Strawberry,"Often packaged; lookup may depend on package and retailer.",example_only
-tomato,4064,varies,Tomato,"Tomato PLUs vary by variety, organic status, and retailer.",example_only
-zucchini,4067,conventional,Zucchini,"Common zucchini code; verify retailer mapping before use.",example_only
-
+apple_golden_delicious,4020,conventional,Golden Delicious Apple,Large size; small is often 4021.,example_only
+apple_golden_delicious,4021,conventional,Golden Delicious Apple,Small size.,example_only
+apple_granny_smith,4017,conventional,Granny Smith Apple,Large size; small is often 4139.,example_only
+apple_granny_smith,4139,conventional,Granny Smith Apple,Small size.,example_only
+apple_pink_lady,4130,conventional,Pink Lady / Cripps Pink Apple,Large size; small is often 4128.,example_only
+apple_pink_lady,4128,conventional,Pink Lady / Cripps Pink Apple,Small size.,example_only
+apple_red_delicious,4016,conventional,Red Delicious Apple,Large size; small is often 4015.,example_only
+apple_red_delicious,4015,conventional,Red Delicious Apple,Small size.,example_only
+apple_gala,4133,varies,Gala Apple,Gala codes vary by size and retailer; verify.,example_only
+apple_gala,4135,varies,Gala Apple,Gala codes vary by size and retailer; verify.,example_only
+asparagus,4080,conventional,Asparagus,Green asparagus.,example_only
+avocado,4046,conventional,Avocado,Hass; small or medium.,example_only
+avocado,4225,conventional,Avocado,Hass; large.,example_only
+banana,4011,conventional,Banana,Common conventional banana code.,example_only
+banana,94011,organic,Banana,Organic codes add a leading 9.,example_only
+beet_red,4540,varies,Red Beet,Loose beets; bunched beets often use 4539.,example_only
+beet_red,4539,varies,Red Beet,Bunched beets.,example_only
+cabbage,4069,conventional,Cabbage,Green cabbage.,example_only
+cantaloupe,4050,conventional,Cantaloupe,Small; large is often 4319.,example_only
+cantaloupe,4319,conventional,Cantaloupe,Large.,example_only
+carrot,4562,conventional,Carrot,Loose carrots.,example_only
+cauliflower,4079,conventional,Cauliflower,White cauliflower.,example_only
+cucumber,4062,conventional,Cucumber,Slicing cucumber; English/hothouse is often 4593.,example_only
+cucumber,4593,conventional,Cucumber,English / hothouse cucumber.,example_only
+eggplant,4081,conventional,Eggplant,Regular purple eggplant.,example_only
+garlic,4608,conventional,Garlic,Loose garlic bulb.,example_only
+ginger_root,4612,conventional,Ginger Root,Loose ginger root.,example_only
+grapefruit_red,4282,varies,Red Grapefruit,Grapefruit codes vary by size and growing region; verify.,example_only
+kiwi,4030,conventional,Kiwi,Green kiwifruit.,example_only
+leek,4629,conventional,Leek,Loose leeks.,example_only
+lemon,4053,conventional,Lemon,Common lemon code; large is often 4958.,example_only
+lemon,4958,conventional,Lemon,Large lemon.,example_only
+lime,4048,conventional,Lime,Small lime; large is often 4305.,example_only
+lime,4305,conventional,Lime,Large lime.,example_only
+mandarin,4450,varies,Mandarin / Clementine,Clementine; satsuma and tangerine codes differ by retailer.,example_only
+mango,4959,conventional,Mango,Large; small is often 4051.,example_only
+mango,4051,conventional,Mango,Small.,example_only
+melon_honeydew,4034,conventional,Honeydew Melon,Regular honeydew.,example_only
+mushroom_brown,4650,varies,Brown Mushroom,Loose brown / cremini mushrooms; verify.,example_only
+nectarine,4036,varies,Nectarine,Yellow nectarine; size codes vary.,example_only
+onion_red,4082,conventional,Red Onion,Loose red onion.,example_only
+onion_white,4663,conventional,White Onion,Loose white onion.,example_only
+onion_yellow,4093,conventional,Yellow Onion,Loose yellow onion.,example_only
+orange,4012,varies,Orange,Navel orange; codes vary by type and size.,example_only
+papaya,4052,varies,Papaya,Small papaya; large or Maradol papaya uses other codes.,example_only
+peach,4044,conventional,Peach,Yellow peach; small. Large is often 4038.,example_only
+peach,4038,conventional,Peach,Yellow peach; large.,example_only
+pear_anjou,4025,conventional,Anjou Pear,Green Anjou; small. Large is often 4416.,example_only
+pear_anjou,4416,conventional,Anjou Pear,Green Anjou; large.,example_only
+pear_bosc,4026,conventional,Bosc Pear,Small; large is often 4413.,example_only
+pear_bosc,4413,conventional,Bosc Pear,Large.,example_only
+pepper_green,4065,conventional,Green Bell Pepper,Green bell pepper.,example_only
+pepper_orange,3121,conventional,Orange Bell Pepper,Orange bell pepper.,example_only
+pepper_red,4088,conventional,Red Bell Pepper,Red bell pepper.,example_only
+pepper_yellow,4689,conventional,Yellow Bell Pepper,Yellow bell pepper.,example_only
+pineapple,4430,conventional,Pineapple,Regular pineapple.,example_only
+plum,4042,varies,Plum,Red plum; black plums often use 4040.,example_only
+plum,4040,varies,Plum,Black plum.,example_only
+pomegranate,3127,varies,Pomegranate,Pomegranate codes vary by size; verify.,example_only
+potato_floury,4072,conventional,Russet Potato,Russet / baking potato.,example_only
+potato_red,4073,conventional,Red Potato,Red potato.,example_only
+potato_yellow,4727,conventional,Yellow Potato,Yellow potato.,example_only
+sweet_potato,4816,conventional,Sweet Potato,Red / orange sweet potato.,example_only
+tomato_beefsteak,4799,conventional,Beefsteak Tomato,Beefsteak tomato.,example_only
+tomato_regular,4064,conventional,Tomato,Regular round red tomato.,example_only
+tomato_on_vine,4664,conventional,Tomatoes on the Vine,Tomatoes on the vine / cluster.,example_only
+watermelon,4031,varies,Watermelon,Whole seeded watermelon; seedless is often 3421.,example_only
+watermelon,3421,varies,Watermelon,Seedless watermelon.,example_only
+zucchini,4067,conventional,Zucchini,Green zucchini.,example_only

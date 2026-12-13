@@ -1,0 +1,140 @@
+{
+  "output": "models/cashiervision_clip/model.pt",
+  "chosen": {
+    "blend": 0.2,
+    "weight_decay": 0.1,
+    "steps": 4000,
+    "val_top1": 0.9617347121238708,
+    "val_top3": 1.0
+  },
+  "temperature": 0.3358476161956787,
+  "seconds": 1844,
+  "search": [
+    {
+      "blend": 0.0,
+      "weight_decay": 0.0001,
+      "steps": 1500,
+      "val_top1": 0.9591836929321289,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.0,
+      "weight_decay": 0.0001,
+      "steps": 4000,
+      "val_top1": 0.956632673740387,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.0,
+      "weight_decay": 0.01,
+      "steps": 1500,
+      "val_top1": 0.9591836929321289,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.0,
+      "weight_decay": 0.01,
+      "steps": 4000,
+      "val_top1": 0.954081654548645,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.0,
+      "weight_decay": 0.1,
+      "steps": 1500,
+      "val_top1": 0.9591836929321289,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.0,
+      "weight_decay": 0.1,
+      "steps": 4000,
+      "val_top1": 0.954081654548645,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.2,
+      "weight_decay": 0.0001,
+      "steps": 1500,
+      "val_top1": 0.9438775777816772,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.2,
+      "weight_decay": 0.0001,
+      "steps": 4000,
+      "val_top1": 0.9591836929321289,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.2,
+      "weight_decay": 0.01,
+      "steps": 1500,
+      "val_top1": 0.9438775777816772,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.2,
+      "weight_decay": 0.01,
+      "steps": 4000,
+      "val_top1": 0.9591836929321289,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.2,
+      "weight_decay": 0.1,
+      "steps": 1500,
+      "val_top1": 0.9438775777816772,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.2,
+      "weight_decay": 0.1,
+      "steps": 4000,
+      "val_top1": 0.9617347121238708,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.4,
+      "weight_decay": 0.0001,
+      "steps": 1500,
+      "val_top1": 0.9387755393981934,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.4,
+      "weight_decay": 0.0001,
+      "steps": 4000,
+      "val_top1": 0.9387755393981934,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.4,
+      "weight_decay": 0.01,
+      "steps": 1500,
+      "val_top1": 0.9387755393981934,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.4,
+      "weight_decay": 0.01,
+      "steps": 4000,
+      "val_top1": 0.9387755393981934,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.4,
+      "weight_decay": 0.1,
+      "steps": 1500,
+      "val_top1": 0.9387755393981934,
+      "val_top3": 1.0
+    },
+    {
+      "blend": 0.4,
+      "weight_decay": 0.1,
+      "steps": 4000,
+      "val_top1": 0.9387755393981934,
+      "val_top3": 1.0
+    }
+  ]
+}

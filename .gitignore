@@ -9,6 +9,12 @@ reports/figures/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !models/.gitkeep
+# The trained classifier head is small (well under 1 MB) and ships with the repo
+# so the app works right after cloning. CLIP weights download automatically.
+!models/cashiervision_clip/
+models/cashiervision_clip/*
+!models/cashiervision_clip/model.pt
+!models/cashiervision_clip/training_summary.json
 !reports/figures/.gitkeep
 
 
@@ -21,8 +27,11 @@ data/external/
 # IDE settings
 .idea/
 
-# Generated evaluation reports; regenerate with scripts/evaluate_on_manifest.py
+# Generated evaluation reports; regenerate with the evaluate scripts
 reports/*.json
+!reports/cashiervision_eval_test.json
+!reports/figures/confusion_matrix_test.png
+!reports/figures/app_screenshot.png
 
 # Local working memo, not part of the project history
 CLAUDE_HANDOFF.md

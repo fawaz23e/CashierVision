@@ -2,15 +2,21 @@
 
 ## Current Status
 
-Phase 1 is complete as a scaffold:
+All seven phases are done (December 2026):
 
-- The project has a clear cashier-assist framing.
-- The MVP class list exists in `configs/classes_mvp.txt`.
-- The example PLU mapping exists in `data/plu_mapping.csv`.
-- The PLU validation script and unit tests pass.
-- The Streamlit app can already demonstrate the PLU lookup layer.
+- 54 produce classes (`configs/produce_catalog.csv`), mapped from the Grocery Store
+  Dataset (real store photos) and Fruits-360 (studio photos).
+- Classifier: frozen OpenCLIP ViT-L/14 (DFN-2B) + a trained linear head, blended with
+  CLIP zero-shot scores, with calibrated confidence (`scripts/train_cashiervision.py`).
+- Multi-view prediction for small, off-centre or awkwardly angled items
+  (`src/cashiervision/predictor.py`).
+- Held-out evaluation with stress tests and a confusion matrix
+  (`scripts/evaluate_cashiervision.py`, `reports/`).
+- PLU assist layer with size/organic notes for every class that has a reliable code.
+- Web app (FastAPI + custom UI) replacing the Streamlit placeholder (`app/`).
 
-The project is not yet a trained ML system. The next priority is to build a reproducible data and baseline-model pipeline.
+The phase notes below record the original plan. The ResNet18 baseline from Phase 3 is
+kept for comparison.
 
 ## Positioning
 
